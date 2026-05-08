@@ -1,0 +1,2 @@
+Model,RMSE,MAE,MAPE (%),Bias,Peak Precision,Peak Recall,Peak F1,Very Good (%),Good (%),Regular (%),Unreliable (%),Reliability (%)
+SARIMA,140.7,108.792,34.394,81.769,0.0,0.0,0.0,43.4,28.3,17.0,11.3,88.7

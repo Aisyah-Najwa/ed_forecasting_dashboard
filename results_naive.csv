@@ -1,0 +1,2 @@
+Model,RMSE,MAE,MAPE (%),Bias,Peak Precision,Peak Recall,Peak F1,Very Good (%),Good (%),Regular (%),Unreliable (%),Reliability (%)
+Seasonal Naive,206.19,164.528,45.965,-61.057,0.2,0.167,0.182,28.3,17.0,17.0,37.7,62.3

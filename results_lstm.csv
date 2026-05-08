@@ -1,0 +1,2 @@
+Model,RMSE,MAE,MAPE (%),Bias,Peak Precision,Peak Recall,Peak F1,Very Good (%),Good (%),Regular (%),Unreliable (%),Reliability (%)
+LSTM,113.035,79.361,25.527,-39.185,0.0,0.0,0.0,70.7,17.1,4.9,7.3,92.7

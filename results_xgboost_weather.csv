@@ -1,0 +1,2 @@
+Model,RMSE,MAE,MAPE (%),Bias,Peak Precision,Peak Recall,Peak F1,Very Good (%),Good (%),Regular (%),Unreliable (%),Reliability (%)
+XGBoost+Weather,97.308,66.668,23.569,33.593,0.0,0.0,0.0,75.5,15.1,7.5,1.9,98.1

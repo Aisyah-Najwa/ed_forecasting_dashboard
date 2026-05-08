@@ -1,0 +1,6 @@
+Model,Total Cost,Weeks Overstaffed,Weeks Understaffed,Weeks Exact,Mean Gap,Mean Abs Gap,Max Overstaffing,Max Understaffing
+Naive,5549.0,12,29,0,-47.44,74.41,289,-199
+SARIMA,2282.0,36,5,0,35.68,49.0,257,-93
+XGBoost,1557.0,31,10,0,10.61,28.85,248,-68
+LSTM,2827.0,8,33,0,-19.37,39.51,214,-140
+XGBoost+Weather,1656.0,31,10,0,13.54,31.44,245,-77
